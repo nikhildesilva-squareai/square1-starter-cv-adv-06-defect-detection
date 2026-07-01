@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+dataset/
+*.onnx
+*.pt
+*.pth
+*.pkl
+wandb/
+runs/
+outputs/
+
+# Square 1: keep dataset tracked; never commit the zip artifact
+!dataset/
+!dataset/**
+dataset.zip
